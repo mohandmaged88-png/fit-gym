@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>POWER FIT Gym</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>POWER FIT</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#plans">Membership</a>
+            <a href="#classes">Classes</a>
+            <a href="#profile">My Profile</a>
+            <a href="#admin">Admin</a>
+            <a href="#trainer">Trainer</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h2>Welcome to POWER FIT Gym</h2>
+
+            <p>Your Fitness Journey Starts Here</p>
+
+            <button onclick="showLogin()">Login</button>
+
+            <button onclick="showRegister()">Register</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMBERSHIP PLANS -->
+    <section id="plans">
+
+        <h2>Membership Plans</h2>
+
+        <div id="plansContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- AVAILABLE CLASSES -->
+    <section id="classes">
+
+        <h2>Available Classes</h2>
+
+        <div id="classesContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- MY PROFILE -->
+    <section id="profile">
+
+        <h2>My Profile</h2>
+
+        <div id="profileContainer">
+
+            <div class="card profile-card">
+
+                <div class="profile-icon">👤</div>
+
+                <h3>Member Information</h3>
+
+                <p>
+                    <strong>Full Name:</strong>
+                    MOHAND MAGED
+                </p>
+
+                <p>
+                    <strong>Member ID:</strong>
+                    1001
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    MOHAND MAGED23@gmail.com
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    01557308560
+                </p>
+
+                <p>
+                    <strong>Membership:</strong>
+                    Premium
+                </p>
+
+                <p>
+                    <strong>Start Date:</strong>
+                    01/12/2026
+                </p>
+
+                <p>
+                    <strong>End Date:</strong>
+                    01/03/2027
+                </p>
+
+                <p>
+                    <strong>Status:</strong>
+                    <span class="active-status">Active</span>
+                </p>
+
+                <button onclick="alert('Profile information')">
+                    Edit Profile
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ADMIN DASHBOARD -->
+    <section id="admin">
+
+        <h2>Admin Dashboard</h2>
+
+        <div id="adminContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- TRAINER DASHBOARD -->
+    <section id="trainer">
+
+        <h2>Trainer Dashboard</h2>
+
+        <div id="trainerContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>POWER FIT</h2>
+
+        <p>Your Fitness Journey Starts Here</p>
+
+        <p>© 2026 POWER FIT Gym. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- LOGIN / REGISTER MODAL -->
+    <div id="modal" class="modal">
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

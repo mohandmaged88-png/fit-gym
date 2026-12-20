@@ -1,0 +1,405 @@
+
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #202b3c;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #101e33;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ff4545;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff4545;
+}
+
+/* ===== HERO ===== */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(90deg, #101e33ee, #101e3370),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+        center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #e1e6ef;
+    margin-bottom: 25px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background: #ed3838;
+    color: white;
+    border: none;
+    padding: 13px 27px;
+    margin: 8px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #c82020;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #ed383855;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+section:nth-of-type(even) {
+    background: #ffffff;
+}
+
+section h2 {
+    color: #101e33;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #ed3838;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* ===== CARDS ===== */
+#plansContainer,
+#classesContainer {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 24px;
+    width: 270px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #15243a12;
+    border: 1px solid #e9edf3;
+    transition: .3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #15243a20;
+    border-color: #ed3838;
+}
+
+.card h3 {
+    color: #14243b;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.card p {
+    color: #68758a;
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+.card button {
+    width: 100%;
+    margin: 18px 0 0;
+}
+
+/* ===== PROFILE SECTION ===== */
+#profile {
+    background: #f5f7fb;
+}
+
+#profileContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+#profileContainer .card {
+    background: white;
+    width: 450px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e5eaf1;
+    box-shadow: 0 5px 25px #15243a12;
+    text-align: left;
+    line-height: 2;
+}
+
+#profileContainer .card h3 {
+    color: #101e33;
+    font-size: 25px;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #ed3838;
+    margin-bottom: 20px;
+}
+
+#profileContainer .card p {
+    color: #526176;
+    font-size: 15px;
+    padding: 7px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+#profileContainer .card .success {
+    color: #159447;
+    font-weight: bold;
+}
+
+#profileContainer .card button {
+    width: 100%;
+}
+
+/* ===== ADMIN & TRAINER DASHBOARD ===== */
+#adminContainer,
+#trainerContainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#adminContainer .card,
+#trainerContainer .card {
+    width: min(100%, 450px);
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* ===== MODAL ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #081426cc;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal form {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    width: min(100%, 380px);
+    box-shadow: 0 15px 50px #0004;
+    text-align: center;
+}
+
+.modal form h2 {
+    color: #101e33;
+    margin-bottom: 20px;
+}
+
+.modal input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #dce2eb;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+.modal input:focus {
+    border-color: #ed3838;
+    box-shadow: 0 0 0 3px #ed383820;
+}
+
+/* ===== SUCCESS ===== */
+.success {
+    color: #159447;
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #101e33;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 50px 18px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #profileContainer .card {
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+/* ===== MY PROFILE ===== */
+
+#profile {
+    background: #f5f7fb;
+    min-height: 450px;
+    padding: 65px 20px;
+}
+
+#profileContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#profileContainer .profile-card {
+    width: 420px;
+    max-width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: left;
+    box-shadow: 0 5px 25px #15243a15;
+    border: 1px solid #e5eaf1;
+}
+
+.profile-icon {
+    width: 75px;
+    height: 75px;
+    background: #101e33;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+}
+
+.profile-card h3 {
+    text-align: center;
+    color: #101e33;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.profile-card p {
+    padding: 12px 5px;
+    border-bottom: 1px solid #edf0f5;
+    color: #526176;
+    font-size: 14px;
+}
+
+.profile-card strong {
+    color: #101e33;
+}
+
+.active-status {
+    color: #159447;
+    font-weight: bold;
+}
+
+.profile-card button {
+    width: 100%;
+    margin: 22px 0 0;
+}
